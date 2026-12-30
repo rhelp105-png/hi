@@ -1,4 +1,4 @@
 {
-  "databaseURL": "https://cloudflareapi-dbfbc-default-rtdb.firebaseio.com",
+  "project_id": "cloudflareapi-dbfbc",
   "workerURL": "https://helptsting.rhelp105.workers.dev"
 }
