@@ -1,5 +1,6 @@
 {
   "databaseURL": "https://cloudflareapi-dbfbc-default-rtdb.firebaseio.com",
+  "workerURL": "https://helptsting.rhelp105.workers.dev",
   "app_id": "1:883905081434:android:a7e61fabd8568268ee2863",
   "current_key": "AIzaSyC12jx4tuIsZSKJrKFuJzTcjX9HzZBuF38"
 }
